@@ -12,10 +12,11 @@ I build reproducible clinical biostatistics engines, HIPAA-aligned longitudinal 
 
 | Repository | Domain & Dataset | Stack & Verified Highlights |
 | :--- | :--- | :--- |
+| **[us-hospital-vbc-hrrp-powerbi-suite](https://github.com/abdalatyf/us-hospital-vbc-hrrp-powerbi-suite)** | **US Medicare HRRP (`3,055` Hospitals) + `130-US Hospitals` (`N = 101,766`)** | `Power BI (.pbip/TMDL/PBIR)` · `DAX` · `SQLite Star Schema` — Decoupled dual Kimball stars (`20/20` tests, `0` schema errors), CMS `<11` small-cell MNAR audit (`48.15%` penalized, `Median ERR = 0.9973`), `ALOS 4.40d` vs. `GMLOS 3.47d`, `11.29%` eligible `<30d` readmissions, and `Keep all filters = On` drill-through. |
 | **[support2-icu-biostatistics-survival](https://github.com/abdalatyf/support2-icu-biostatistics-survival)** | **Multi-Center US Critical Care (`SUPPORT2`, $N = 9,105$)** | `Python` · `SciPy` · `Statsmodels` · `Lifelines` — Automated 4-arm `Table 1`, Metastatic Cancer confounding reversal (`Crude OR 0.62` $\rightarrow$ `aOR 1.75`), Physician-vs-Model `ROC-AUC` (`0.825` vs. `0.814`), and 5.5-year Cox PH survival (`C-index = 0.7004`). |
 | **[mimic4-hipaa-ehr-cohort-pipeline](https://github.com/abdalatyf/mimic4-hipaa-ehr-cohort-pipeline)** | **Real Hospital EHR (`PhysioNet MIMIC-IV Demo v2.2`)** | `Python` · `MySQL 8.0` · `Pandas` · `HMAC-SHA256` — Multi-CTE 30-day unplanned readmission & 24h index lab engine (`ALOS`, `GMLOS`, `KDIGO` staging) with `HIPAA Safe Harbor` pseudonymization and `100.0%` interval-preserving date shifting. |
 | **[Financial_Risk_EWS](https://github.com/abdalatyf/Financial_Risk_EWS)** | **US Commercial Banking Panel (`20 Banks × 60 Quarters`)** | `Python ETL` · `MySQL 8.0 Star Schema` · `Power BI` — `121,328` verified warehouse rows across 9 tables (`3` Facts, `6` Dimensions), cutting raw FFIEC extraction by `82%` (`15 GB` $\rightarrow$ `2.7 GB`). |
-| **[abdalatyf.github.io](https://abdalatyf.com)** | **Interactive Case Studies & Executive BI** | Live showcase featuring full publication figures (`1700 × 970` px), Star Schema diagrams, and the **5-Page Executive Power BI Application** (`19+` DAX measures & drill-through UX). |
+| **[abdalatyf.github.io](https://abdalatyf.com)** | **Interactive Case Studies & Executive BI** | Live portfolio featuring interactive browser demos, publication clinical figures, and native Power BI dashboards. |
 
 ---
 
